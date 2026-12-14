@@ -37,6 +37,15 @@ npm test
 npm run build
 ```
 
+## Team king-julian
+
+| Name | Role |
+| --- | --- |
+| Elifana Gokot | TBD |
+| Nourane Chaouachi | TBD |
+| Kevin Mani | TBD |
+| Klea Shuli | TBD |
+
 ## Data
 
 The [research CSVs](data/research/) are included in the clone. They provide the summary indicators for the 209 issuers and the weights of the 211 benchmark constituents. The [positions.csv](data/research/positions.csv) file contains 12 fictional positions. The portfolio is entirely fictional. The [data dictionary](data/research/README.md) specifies the columns, their units and how missing data is handled. Put exports with restricted usage in `data/local/`, outside the public front end and in line with the source licenses. Keep API keys (models, data providers) in the environment of your server or local script, never in the code.
